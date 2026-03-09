@@ -1,0 +1,24 @@
+{
+    "android":{
+            "platformName": "Android",
+            "appium:deviceName": "sdk_gphone64_arm64",
+            "appium:platformVersion": "13.0",
+            "appium:automationName": "UiAutomator2",
+            "appium:app": "/Users/ricardo/Documents/projects/mobile-scriptlab/android/app/build/outputs/apk/debug/app-debug.apk",
+            "appium:ensureWebviewsHavePages": true,
+            "appium:nativeWebScreenshot": true,
+            "appium:newCommandTimeout": 3600,
+            "appium:connectHardwareKeyboard": true
+    },
+    "ios":{
+            "platformName": "OS",
+            "appium:deviceName": "iPhone 16",
+            "appium:platformVersion": "26.0",
+            "appium:automationName": "XCUITest",
+            "appium:app": "/Users/ricardo/workspace/simplenight-poc-framework/app/ios/wdio.zip",
+            "appium:ensureWebviewsHavePages": true,
+            "appium:nativeWebScreenshot": true,
+            "appium:newCommandTimeout": 3600,
+            "appium:connectHardwareKeyboard": true
+        }
+}
